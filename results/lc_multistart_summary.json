@@ -1,0 +1,44 @@
+{
+  "Methoxyethanol": {
+    "dE_start0": 23.41,
+    "dE_lowest_minima": 23.42,
+    "dE_range_low_lying": [
+      23.39,
+      23.44
+    ],
+    "n_converged_starts": {
+      "Mg_DME2_MeOEt": 7,
+      "DME": 7,
+      "Mg_DME3": 7,
+      "Methoxyethanol": 7
+    }
+  },
+  "DMA": {
+    "dE_start0": 10.77,
+    "dE_lowest_minima": 10.77,
+    "dE_range_low_lying": [
+      10.74,
+      10.79
+    ],
+    "n_converged_starts": {
+      "Mg_DME2_DMA": 7,
+      "DME": 7,
+      "Mg_DME3": 7,
+      "DMA": 7
+    }
+  },
+  "Betaine": {
+    "dE_start0": -12.35,
+    "dE_lowest_minima": -10.32,
+    "dE_range_low_lying": [
+      -10.35,
+      -10.3
+    ],
+    "n_converged_starts": {
+      "Mg_DME2_Betaine": 7,
+      "DME": 7,
+      "Mg_DME3": 7,
+      "Betaine": 7
+    }
+  }
+}

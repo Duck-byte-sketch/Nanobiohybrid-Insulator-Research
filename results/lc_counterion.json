@@ -1,0 +1,82 @@
+{
+  "Cl-": {
+    "E_Eh": -4.875440437099
+  },
+  "DME": {
+    "E_Eh": -21.77967888116,
+    "converged": true
+  },
+  "Methoxyethanol": {
+    "E_Eh": -18.624451659307,
+    "converged": true
+  },
+  "DMA": {
+    "E_Eh": -20.167986050218,
+    "converged": true
+  },
+  "Betaine": {
+    "E_Eh": -27.377755538642,
+    "converged": true
+  },
+  "Mg_DME3+Cl": {
+    "E_Eh": -70.327369748256,
+    "converged": true,
+    "Mg_O_A": [
+      1.921,
+      1.922,
+      1.943,
+      1.943,
+      1.998,
+      1.998
+    ],
+    "bonds_same": true,
+    "xyz": "lc_work/counterion/Mg_DME3_Cl_0/xtbopt.xyz",
+    "Mg_Cl_A": 4.77,
+    "site": "outer-sphere"
+  },
+  "Mg_DME2_MeOEt+Cl": {
+    "E_Eh": -67.170665573876,
+    "converged": true,
+    "Mg_O_A": [
+      1.971,
+      1.99,
+      1.992,
+      2.02,
+      2.062
+    ],
+    "bonds_same": true,
+    "xyz": "lc_work/counterion/Mg_DME2_MeOEt_Cl_2/xtbopt.xyz",
+    "Mg_Cl_A": 2.324,
+    "site": "contact"
+  },
+  "Mg_DME2_DMA+Cl": {
+    "E_Eh": -68.724095014373,
+    "converged": true,
+    "Mg_O_A": [
+      1.878,
+      2.01,
+      2.014,
+      2.047,
+      2.067
+    ],
+    "bonds_same": true,
+    "xyz": "lc_work/counterion/Mg_DME2_DMA_Cl_1/xtbopt.xyz",
+    "Mg_Cl_A": 2.335,
+    "site": "contact"
+  },
+  "Mg_DME2_Betaine+Cl": {
+    "E_Eh": -75.954662312647,
+    "converged": true,
+    "Mg_O_A": [
+      1.86,
+      2.011,
+      2.022,
+      2.031,
+      2.056
+    ],
+    "bonds_same": true,
+    "xyz": "lc_work/counterion/Mg_DME2_Betaine_Cl_1/xtbopt.xyz",
+    "Mg_Cl_A": 2.331,
+    "site": "contact"
+  }
+}

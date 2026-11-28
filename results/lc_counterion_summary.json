@@ -1,0 +1,42 @@
+{
+  "binding": {
+    "Mg_DME3": {
+      "E_bind_Cl_kcal": -19.4,
+      "Mg_Cl_A": 4.77,
+      "site": "outer-sphere",
+      "CN_O": 6
+    },
+    "Mg_DME2_MeOEt": {
+      "E_bind_Cl_kcal": -41.9,
+      "Mg_Cl_A": 2.324,
+      "site": "contact",
+      "CN_O": 5
+    },
+    "Mg_DME2_DMA": {
+      "E_bind_Cl_kcal": -35.5,
+      "Mg_Cl_A": 2.335,
+      "site": "contact",
+      "CN_O": 5
+    },
+    "Mg_DME2_Betaine": {
+      "E_bind_Cl_kcal": -25.4,
+      "Mg_Cl_A": 2.331,
+      "site": "contact",
+      "CN_O": 5
+    }
+  },
+  "dE_with_Cl": {
+    "Methoxyethanol": {
+      "dE_with_Cl": 0.93,
+      "dE_no_Cl": 23.41
+    },
+    "DMA": {
+      "dE_with_Cl": -5.28,
+      "dE_no_Cl": 10.77
+    },
+    "Betaine": {
+      "dE_with_Cl": -18.33,
+      "dE_no_Cl": -12.35
+    }
+  }
+}

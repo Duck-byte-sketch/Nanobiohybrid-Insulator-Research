@@ -1,0 +1,94 @@
+nohup: ignoring input
+DME              start 0  sigma=0.00  E=-21.779679 Eh  conv=True  CN=0  ok
+DME              start 1  sigma=0.14  E=-21.779682 Eh  conv=True  CN=0  ok
+DME              start 2  sigma=0.18  E=-21.779682 Eh  conv=True  CN=0  ok
+DME              start 3  sigma=0.14  E=-21.779682 Eh  conv=True  CN=0  ok
+DME              start 4  sigma=0.18  E=-21.779686 Eh  conv=True  CN=0  ok
+DME              start 5  sigma=0.15  E=-21.779687 Eh  conv=True  CN=0  ok
+DME              start 6  sigma=0.10  E=-21.779675 Eh  conv=True  CN=0  ok
+Methoxyethanol   start 0  sigma=0.00  E=-18.624452 Eh  conv=True  CN=0  ok
+Methoxyethanol   start 1  sigma=0.08  E=-18.624449 Eh  conv=True  CN=0  ok
+Methoxyethanol   start 2  sigma=0.19  E=-18.624468 Eh  conv=True  CN=0  ok
+Methoxyethanol   start 3  sigma=0.13  E=-18.624454 Eh  conv=True  CN=0  ok
+Methoxyethanol   start 4  sigma=0.11  E=-18.624450 Eh  conv=True  CN=0  ok
+Methoxyethanol   start 5  sigma=0.15  E=-18.624459 Eh  conv=True  CN=0  ok
+Methoxyethanol   start 6  sigma=0.14  E=-18.624445 Eh  conv=True  CN=0  ok
+DMA              start 0  sigma=0.00  E=-20.167986 Eh  conv=True  CN=0  ok
+DMA              start 1  sigma=0.10  E=-20.167986 Eh  conv=True  CN=0  ok
+DMA              start 2  sigma=0.18  E=-20.168005 Eh  conv=True  CN=0  ok
+DMA              start 3  sigma=0.08  E=-20.167971 Eh  conv=True  CN=0  ok
+DMA              start 4  sigma=0.15  E=-20.167988 Eh  conv=True  CN=0  ok
+DMA              start 5  sigma=0.17  E=-20.167989 Eh  conv=True  CN=0  ok
+DMA              start 6  sigma=0.19  E=-20.167966 Eh  conv=True  CN=0  ok
+Betaine          start 0  sigma=0.00  E=-27.377756 Eh  conv=True  CN=0  ok
+Betaine          start 1  sigma=0.14  E=-27.380987 Eh  conv=True  CN=0  ok
+Betaine          start 2  sigma=0.17  E=-27.380997 Eh  conv=True  CN=0  ok
+Betaine          start 3  sigma=0.12  E=-27.380984 Eh  conv=True  CN=0  ok
+Betaine          start 4  sigma=0.10  E=-27.380985 Eh  conv=True  CN=0  ok
+Betaine          start 5  sigma=0.08  E=-27.380983 Eh  conv=True  CN=0  ok
+Betaine          start 6  sigma=0.17  E=-27.380990 Eh  conv=True  CN=0  ok
+Mg_DME3          start 0  sigma=0.00  E=-65.420991 Eh  conv=True  CN=6  ok
+Mg_DME3          start 1  sigma=0.09  E=-65.420988 Eh  conv=True  CN=6  ok
+Mg_DME3          start 2  sigma=0.08  E=-65.420988 Eh  conv=True  CN=6  ok
+Mg_DME3          start 3  sigma=0.08  E=-65.420993 Eh  conv=True  CN=6  ok
+Mg_DME3          start 4  sigma=0.17  E=-65.420983 Eh  conv=True  CN=6  ok
+Mg_DME3          start 5  sigma=0.14  E=-65.420990 Eh  conv=True  CN=6  ok
+Mg_DME3          start 6  sigma=0.20  E=-65.421002 Eh  conv=True  CN=6  ok
+Mg_DME2_MeOEt    start 0  sigma=0.00  E=-62.228453 Eh  conv=True  CN=5  ok
+Mg_DME2_MeOEt    start 1  sigma=0.20  E=-62.228441 Eh  conv=True  CN=5  ok
+Mg_DME2_MeOEt    start 2  sigma=0.12  E=-62.228457 Eh  conv=True  CN=5  ok
+Mg_DME2_MeOEt    start 3  sigma=0.13  E=-62.228443 Eh  conv=True  CN=5  ok
+Mg_DME2_MeOEt    start 4  sigma=0.18  E=-62.228453 Eh  conv=True  CN=5  ok
+Mg_DME2_MeOEt    start 5  sigma=0.09  E=-62.228447 Eh  conv=True  CN=5  ok
+Mg_DME2_MeOEt    start 6  sigma=0.20  E=-62.228454 Eh  conv=True  CN=5  ok
+Mg_DME2_DMA      start 0  sigma=0.00  E=-63.792141 Eh  conv=True  CN=5  ok
+Mg_DME2_DMA      start 1  sigma=0.13  E=-63.792139 Eh  conv=True  CN=5  ok
+Mg_DME2_DMA      start 2  sigma=0.11  E=-63.792138 Eh  conv=True  CN=5  ok
+Mg_DME2_DMA      start 3  sigma=0.16  E=-63.792138 Eh  conv=True  CN=5  ok
+Mg_DME2_DMA      start 4  sigma=0.14  E=-63.792137 Eh  conv=True  CN=5  ok
+Mg_DME2_DMA      start 5  sigma=0.15  E=-63.792133 Eh  conv=True  CN=5  ok
+Mg_DME2_DMA      start 6  sigma=0.15  E=-63.792138 Eh  conv=True  CN=5  ok
+Mg_DME2_Betaine  start 0  sigma=0.00  E=-71.038748 Eh  conv=True  CN=6  ok
+Mg_DME2_Betaine  start 1  sigma=0.16  E=-71.038747 Eh  conv=True  CN=6  ok
+Mg_DME2_Betaine  start 2  sigma=0.09  E=-71.038757 Eh  conv=True  CN=6  ok
+Mg_DME2_Betaine  start 3  sigma=0.08  E=-71.038745 Eh  conv=True  CN=6  ok
+Mg_DME2_Betaine  start 4  sigma=0.08  E=-71.038747 Eh  conv=True  CN=6  ok
+Mg_DME2_Betaine  start 5  sigma=0.12  E=-71.038748 Eh  conv=True  CN=6  ok
+Mg_DME2_Betaine  start 6  sigma=0.13  E=-71.038748 Eh  conv=True  CN=6  ok
+
+=== xTB/ALPB dE (kcal/mol): start-0 should match v3_thermo.json (+23.41, +10.77, -12.35) ===
+Methoxyethanol  start0  +23.41 | lowest minima  +23.42 | range over low-lying minima  +23.39 ..  +23.44
+DMA             start0  +10.77 | lowest minima  +10.77 | range over low-lying minima  +10.74 ..  +10.79
+Betaine         start0  -12.35 | lowest minima  -10.32 | range over low-lying minima  -10.35 ..  -10.30
+Mg_DME3+Cl             placement 0  E=-70.327370  Mg-Cl=4.77 (outer-sphere)  CN(O)=6
+Mg_DME3+Cl             placement 1  E=-70.317251  Mg-Cl=4.864 (outer-sphere)  CN(O)=6
+Mg_DME3+Cl             placement 2  E=-70.323068  Mg-Cl=4.928 (outer-sphere)  CN(O)=6
+Mg_DME3+Cl             placement 3  E=-70.327359  Mg-Cl=4.767 (outer-sphere)  CN(O)=6
+Mg_DME2_MeOEt+Cl       placement 0  E=-67.161119  Mg-Cl=2.313 (contact)  CN(O)=5
+Mg_DME2_MeOEt+Cl       placement 1  E=-67.169450  Mg-Cl=2.306 (contact)  CN(O)=5
+Mg_DME2_MeOEt+Cl       placement 2  E=-67.170666  Mg-Cl=2.324 (contact)  CN(O)=5
+Mg_DME2_MeOEt+Cl       placement 3  E=-67.161092  Mg-Cl=2.313 (contact)  CN(O)=5
+Mg_DME2_DMA+Cl         placement 0  E=-68.715886  Mg-Cl=2.341 (contact)  CN(O)=5
+Mg_DME2_DMA+Cl         placement 1  E=-68.724095  Mg-Cl=2.335 (contact)  CN(O)=5
+Mg_DME2_DMA+Cl         placement 2  E=-68.715893  Mg-Cl=2.338 (contact)  CN(O)=5
+Mg_DME2_DMA+Cl         placement 3  E=-68.723736  Mg-Cl=2.331 (contact)  CN(O)=5
+Mg_DME2_Betaine+Cl     placement 0  E=-75.952981  Mg-Cl=2.27 (contact)  CN(O)=6
+Mg_DME2_Betaine+Cl     placement 1  E=-75.954662  Mg-Cl=2.331 (contact)  CN(O)=5
+Mg_DME2_Betaine+Cl     placement 2  E=-75.942503  Mg-Cl=4.607 (outer-sphere)  CN(O)=6
+Mg_DME2_Betaine+Cl     placement 3  E=-75.953340  Mg-Cl=5.496 (outer-sphere)  CN(O)=6
+
+=== Chloride binding to each dication (kcal/mol, xTB/ALPB; more negative = tighter) ===
+Mg_DME3             -19.4   Mg-Cl 4.77 A (outer-sphere), CN(O)=6
+Mg_DME2_MeOEt       -41.9   Mg-Cl 2.324 A (contact), CN(O)=5
+Mg_DME2_DMA         -35.5   Mg-Cl 2.335 A (contact), CN(O)=5
+Mg_DME2_Betaine     -25.4   Mg-Cl 2.331 A (contact), CN(O)=5
+
+=== dE (kcal/mol): [Mg(DME)3 Cl]+ + L -> [Mg(DME)2(L) Cl]+ + DME  (mixes exchange with Cl- binding) ===
+Methoxyethanol  with Cl-   +0.93 | without 23.41
+DMA             with Cl-   -5.28 | without 10.77
+Betaine         with Cl-  -18.33 | without -12.35
+| Ligand | dE xTB | dG xTB | thermal corr. | dE DFT | dG composite (DFT dE + xTB corr.) | xTB dE, lowest accepted minima (range) | xTB dE with Cl- (mixes exchange and Cl- binding) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Methoxyethanol | +23.41 | +19.51 | -3.91 | +19.02 | +15.11 | +23.42 (+23.39 to +23.44) | +0.93 |
+| DMA | +10.77 | +6.78 | -3.99 | +9.66 | +5.67 | +10.77 (+10.74 to +10.79) | -5.28 |
+| Betaine | -12.35 | -16.36 | -4.01 | -9.57 | -13.58 | -10.32 (-10.35 to -10.3) | -18.33 |

@@ -1,0 +1,704 @@
+{
+  "DME": {
+    "0": {
+      "E_Eh": -21.77967888116,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/DME_0/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.0
+    },
+    "1": {
+      "E_Eh": -21.779681948612,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/DME_1/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.136
+    },
+    "2": {
+      "E_Eh": -21.779681946692,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/DME_2/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.179
+    },
+    "3": {
+      "E_Eh": -21.779681717555,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/DME_3/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.137
+    },
+    "4": {
+      "E_Eh": -21.779685978979,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/DME_4/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.178
+    },
+    "5": {
+      "E_Eh": -21.779687297865,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/DME_5/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.151
+    },
+    "6": {
+      "E_Eh": -21.779675123862,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/DME_6/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.101
+    }
+  },
+  "Methoxyethanol": {
+    "0": {
+      "E_Eh": -18.624451659307,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Methoxyethanol_0/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.0
+    },
+    "1": {
+      "E_Eh": -18.624449096237,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Methoxyethanol_1/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.08
+    },
+    "2": {
+      "E_Eh": -18.624468131602,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Methoxyethanol_2/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.188
+    },
+    "3": {
+      "E_Eh": -18.624453556124,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Methoxyethanol_3/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.132
+    },
+    "4": {
+      "E_Eh": -18.624450049161,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Methoxyethanol_4/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.107
+    },
+    "5": {
+      "E_Eh": -18.624459477757,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Methoxyethanol_5/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.149
+    },
+    "6": {
+      "E_Eh": -18.624445091511,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Methoxyethanol_6/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.136
+    }
+  },
+  "DMA": {
+    "0": {
+      "E_Eh": -20.167986050218,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/DMA_0/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.0
+    },
+    "1": {
+      "E_Eh": -20.167986444387,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/DMA_1/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.101
+    },
+    "2": {
+      "E_Eh": -20.168004677104,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/DMA_2/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.176
+    },
+    "3": {
+      "E_Eh": -20.167971352713,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/DMA_3/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.084
+    },
+    "4": {
+      "E_Eh": -20.167988032022,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/DMA_4/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.149
+    },
+    "5": {
+      "E_Eh": -20.167988742284,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/DMA_5/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.173
+    },
+    "6": {
+      "E_Eh": -20.167965711321,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/DMA_6/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.194
+    }
+  },
+  "Betaine": {
+    "0": {
+      "E_Eh": -27.377755538642,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Betaine_0/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.0
+    },
+    "1": {
+      "E_Eh": -27.380987477333,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Betaine_1/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.139
+    },
+    "2": {
+      "E_Eh": -27.380996571655,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Betaine_2/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.168
+    },
+    "3": {
+      "E_Eh": -27.380984325096,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Betaine_3/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.12
+    },
+    "4": {
+      "E_Eh": -27.3809852987,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Betaine_4/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.096
+    },
+    "5": {
+      "E_Eh": -27.380983276797,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Betaine_5/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.082
+    },
+    "6": {
+      "E_Eh": -27.380989762824,
+      "converged": true,
+      "Mg_O_A": [],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Betaine_6/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.165
+    }
+  },
+  "Mg_DME3": {
+    "0": {
+      "E_Eh": -65.42099119123,
+      "converged": true,
+      "Mg_O_A": [
+        1.95,
+        1.95,
+        1.951,
+        1.951,
+        1.952,
+        1.952
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME3_0/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.0
+    },
+    "1": {
+      "E_Eh": -65.420988000995,
+      "converged": true,
+      "Mg_O_A": [
+        1.95,
+        1.95,
+        1.951,
+        1.951,
+        1.951,
+        1.952
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME3_1/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.085
+    },
+    "2": {
+      "E_Eh": -65.420987784177,
+      "converged": true,
+      "Mg_O_A": [
+        1.949,
+        1.95,
+        1.951,
+        1.951,
+        1.951,
+        1.953
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME3_2/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.083
+    },
+    "3": {
+      "E_Eh": -65.420993370627,
+      "converged": true,
+      "Mg_O_A": [
+        1.949,
+        1.95,
+        1.951,
+        1.951,
+        1.951,
+        1.952
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME3_3/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.081
+    },
+    "4": {
+      "E_Eh": -65.420983069876,
+      "converged": true,
+      "Mg_O_A": [
+        1.95,
+        1.951,
+        1.951,
+        1.951,
+        1.951,
+        1.952
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME3_4/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.168
+    },
+    "5": {
+      "E_Eh": -65.420989641693,
+      "converged": true,
+      "Mg_O_A": [
+        1.95,
+        1.95,
+        1.951,
+        1.952,
+        1.952,
+        1.952
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME3_5/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.137
+    },
+    "6": {
+      "E_Eh": -65.421001737929,
+      "converged": true,
+      "Mg_O_A": [
+        1.95,
+        1.951,
+        1.951,
+        1.952,
+        1.952,
+        1.952
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME3_6/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.199
+    }
+  },
+  "Mg_DME2_MeOEt": {
+    "0": {
+      "E_Eh": -62.228452909717,
+      "converged": true,
+      "Mg_O_A": [
+        1.868,
+        1.894,
+        1.902,
+        1.916,
+        1.934
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME2_MeOEt_0/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.0
+    },
+    "1": {
+      "E_Eh": -62.228441112965,
+      "converged": true,
+      "Mg_O_A": [
+        1.868,
+        1.895,
+        1.902,
+        1.916,
+        1.936
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_MeOEt_1/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.198
+    },
+    "2": {
+      "E_Eh": -62.22845685131,
+      "converged": true,
+      "Mg_O_A": [
+        1.868,
+        1.894,
+        1.901,
+        1.917,
+        1.936
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME2_MeOEt_2/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.115
+    },
+    "3": {
+      "E_Eh": -62.228442568429,
+      "converged": true,
+      "Mg_O_A": [
+        1.867,
+        1.897,
+        1.902,
+        1.919,
+        1.934
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_MeOEt_3/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.133
+    },
+    "4": {
+      "E_Eh": -62.228452611621,
+      "converged": true,
+      "Mg_O_A": [
+        1.868,
+        1.895,
+        1.901,
+        1.916,
+        1.936
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_MeOEt_4/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.175
+    },
+    "5": {
+      "E_Eh": -62.228447292252,
+      "converged": true,
+      "Mg_O_A": [
+        1.869,
+        1.894,
+        1.901,
+        1.916,
+        1.935
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME2_MeOEt_5/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.091
+    },
+    "6": {
+      "E_Eh": -62.22845350882,
+      "converged": true,
+      "Mg_O_A": [
+        1.867,
+        1.894,
+        1.902,
+        1.92,
+        1.934
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_MeOEt_6/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.196
+    }
+  },
+  "Mg_DME2_DMA": {
+    "0": {
+      "E_Eh": -63.79214132952,
+      "converged": true,
+      "Mg_O_A": [
+        1.782,
+        1.874,
+        1.887,
+        1.947,
+        1.959
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME2_DMA_0/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.0
+    },
+    "1": {
+      "E_Eh": -63.792139492678,
+      "converged": true,
+      "Mg_O_A": [
+        1.783,
+        1.874,
+        1.888,
+        1.947,
+        1.96
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_DMA_1/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.131
+    },
+    "2": {
+      "E_Eh": -63.792138359094,
+      "converged": true,
+      "Mg_O_A": [
+        1.782,
+        1.874,
+        1.887,
+        1.949,
+        1.958
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME2_DMA_2/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.109
+    },
+    "3": {
+      "E_Eh": -63.792138194781,
+      "converged": true,
+      "Mg_O_A": [
+        1.781,
+        1.874,
+        1.886,
+        1.949,
+        1.96
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_DMA_3/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.155
+    },
+    "4": {
+      "E_Eh": -63.792137284033,
+      "converged": true,
+      "Mg_O_A": [
+        1.782,
+        1.874,
+        1.887,
+        1.948,
+        1.958
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_DMA_4/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.136
+    },
+    "5": {
+      "E_Eh": -63.79213321361,
+      "converged": true,
+      "Mg_O_A": [
+        1.782,
+        1.873,
+        1.889,
+        1.947,
+        1.959
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_DMA_5/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.153
+    },
+    "6": {
+      "E_Eh": -63.792138271443,
+      "converged": true,
+      "Mg_O_A": [
+        1.782,
+        1.873,
+        1.888,
+        1.948,
+        1.96
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_DMA_6/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.151
+    }
+  },
+  "Mg_DME2_Betaine": {
+    "0": {
+      "E_Eh": -71.038747764242,
+      "converged": true,
+      "Mg_O_A": [
+        1.929,
+        1.937,
+        1.95,
+        1.959,
+        2.01,
+        2.018
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME2_Betaine_0/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.0
+    },
+    "1": {
+      "E_Eh": -71.038746848423,
+      "converged": true,
+      "Mg_O_A": [
+        1.929,
+        1.937,
+        1.95,
+        1.957,
+        2.011,
+        2.017
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_Betaine_1/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.164
+    },
+    "2": {
+      "E_Eh": -71.038756826454,
+      "converged": true,
+      "Mg_O_A": [
+        1.929,
+        1.937,
+        1.949,
+        1.96,
+        2.011,
+        2.017
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME2_Betaine_2/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.086
+    },
+    "3": {
+      "E_Eh": -71.038744902948,
+      "converged": true,
+      "Mg_O_A": [
+        1.929,
+        1.939,
+        1.949,
+        1.957,
+        2.009,
+        2.018
+      ],
+      "bonds_same": true,
+      "xyz": "lc_work/multistart/Mg_DME2_Betaine_3/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.08
+    },
+    "4": {
+      "E_Eh": -71.038746524901,
+      "converged": true,
+      "Mg_O_A": [
+        1.93,
+        1.937,
+        1.95,
+        1.959,
+        2.01,
+        2.019
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_Betaine_4/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.08
+    },
+    "5": {
+      "E_Eh": -71.038748409804,
+      "converged": true,
+      "Mg_O_A": [
+        1.929,
+        1.937,
+        1.948,
+        1.958,
+        2.01,
+        2.018
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_Betaine_5/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.119
+    },
+    "6": {
+      "E_Eh": -71.038747538975,
+      "converged": true,
+      "Mg_O_A": [
+        1.929,
+        1.937,
+        1.948,
+        1.958,
+        2.012,
+        2.017
+      ],
+      "bonds_same": false,
+      "xyz": "lc_work/multistart/Mg_DME2_Betaine_6/xtbopt.xyz",
+      "same_topology": true,
+      "sigma": 0.126
+    }
+  }
+}
