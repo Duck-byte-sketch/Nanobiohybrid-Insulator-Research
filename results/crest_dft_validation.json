@@ -1,0 +1,120 @@
+{
+  "free_DME": {
+    "xyz_path": "biohybrid_screen_v2/free_DME/xtbopt.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 0,
+    "converged": true,
+    "E_dft_Eh": -309.01041714,
+    "elapsed_sec": 23.7
+  },
+  "free_Amide_DMA": {
+    "xyz_path": "biohybrid_screen_v2/free_Amide_DMA/xtbopt.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 0,
+    "converged": true,
+    "E_dft_Eh": -287.97551148,
+    "elapsed_sec": 30.5
+  },
+  "free_MeOEt": {
+    "xyz_path": "biohybrid_screen_v2/complex_Mg_DME2_Methoxyethanol/input.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 0,
+    "converged": true,
+    "E_dft_Eh": -1087.5003329,
+    "elapsed_sec": 827.7
+  },
+  "free_Cl": {
+    "xyz_path": "lc_work/counterion/Cl_free/xtbopt.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": -1,
+    "converged": true,
+    "E_dft_Eh": -460.39964083,
+    "elapsed_sec": 0.2
+  },
+  "free_Zwitterion_Bet": {
+    "xyz_path": "hc_work/crest_exact/free_Zwitterion_Bet/crest_best.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 0,
+    "converged": true,
+    "E_dft_Eh": -402.54475,
+    "elapsed_sec": 75.4
+  },
+  "complex_Mg_DME2_DME": {
+    "xyz_path": "hc_work/crest_exact/complex_Mg_DME2_DME/crest_best.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 2,
+    "converged": true,
+    "E_dft_Eh": -1127.00382478,
+    "elapsed_sec": 1148.2
+  },
+  "complex_Mg_DME2_Zwitterion_Bet": {
+    "xyz_path": "hc_work/crest_exact/complex_Mg_DME2_Zwitterion_Bet/crest_best.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 2,
+    "converged": true,
+    "E_dft_Eh": -1220.54997906,
+    "elapsed_sec": 1512.3
+  },
+  "complex_Mg_DME2_Amide_DMA": {
+    "xyz_path": "hc_work/crest_exact/complex_Mg_DME2_Amide_DMA/crest_best.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 2,
+    "converged": true,
+    "E_dft_Eh": -1105.95086441,
+    "elapsed_sec": 1227.2
+  },
+  "counterion_Mg_DME3_Cl_0": {
+    "xyz_path": "hc_work/crest_exact/counterion_Mg_DME3_Cl_0/crest_best.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 1,
+    "converged": true,
+    "E_dft_Eh": -1587.43062783,
+    "elapsed_sec": 1440.2
+  },
+  "counterion_Mg_DME2_Betaine_Cl_1": {
+    "xyz_path": "hc_work/crest_exact/counterion_Mg_DME2_Betaine_Cl_1/crest_best.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 1,
+    "converged": true,
+    "E_dft_Eh": -1680.99674902,
+    "elapsed_sec": 1859.3
+  },
+  "counterion_Mg_DME2_DMA_Cl_1": {
+    "xyz_path": "hc_work/crest_exact/counterion_Mg_DME2_DMA_Cl_1/crest_best.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 1,
+    "converged": true,
+    "E_dft_Eh": -1566.42251531,
+    "elapsed_sec": 1429.7
+  },
+  "counterion_Mg_DME2_MeOEt_Cl_2": {
+    "xyz_path": "hc_work/crest_exact/counterion_Mg_DME2_MeOEt_Cl_2/crest_best.xyz",
+    "basis": "ma-def2-tzvp",
+    "solvation": "ddCOSMO(eps=7.43)",
+    "charge": 1,
+    "converged": true,
+    "E_dft_Eh": -1548.13083737,
+    "elapsed_sec": 1145.7
+  },
+  "summary_thermodynamics": {
+    "dE_exch_Betaine_kcal": -7.42,
+    "dE_exch_DMA_kcal": 11.33,
+    "selectivity_Bet_over_DMA_kcal": -18.75,
+    "E_bind_Cl_MgDME3_kcal": -17.04,
+    "E_bind_Cl_MgBet_kcal": -29.57,
+    "E_bind_Cl_MgDMA_kcal": -45.19,
+    "dE_exch_with_Cl_Bet_kcal": -19.95,
+    "dE_exch_with_Cl_DMA_kcal": -16.81
+  }
+}

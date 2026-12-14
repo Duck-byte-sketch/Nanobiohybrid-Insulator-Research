@@ -1,0 +1,145 @@
+{
+  "complex_Mg_DME2_Amide_DMA": {
+    "E_best_Eh": -63.79394823,
+    "n_conformers": 34,
+    "CN_O": 5,
+    "Mg_O_A": [
+      1.756,
+      1.9,
+      1.911,
+      1.947,
+      1.95
+    ]
+  },
+  "complex_Mg_DME2_DME": {
+    "E_best_Eh": -65.42102257,
+    "n_conformers": 15,
+    "CN_O": 6,
+    "Mg_O_A": [
+      1.95,
+      1.95,
+      1.95,
+      1.95,
+      1.95,
+      1.951
+    ]
+  },
+  "complex_Mg_DME2_Zwitterion_Bet": {
+    "E_best_Eh": -71.0392923731,
+    "n_conformers": 47,
+    "CN_O": 6,
+    "Mg_O_A": [
+      1.954,
+      1.956,
+      1.968,
+      1.97,
+      1.99,
+      2.008
+    ]
+  },
+  "counterion_Mg_DME2_Betaine_Cl_1": {
+    "E_best_Eh": -75.95679415,
+    "n_conformers": 40,
+    "CN_O": 5,
+    "Mg_O_A": [
+      1.87,
+      1.982,
+      2.029,
+      2.064,
+      2.118
+    ],
+    "Mg_Cl_A": 2.325,
+    "site": "contact"
+  },
+  "counterion_Mg_DME2_DMA_Cl_1": {
+    "E_best_Eh": -68.72579309,
+    "n_conformers": 133,
+    "CN_O": 5,
+    "Mg_O_A": [
+      1.879,
+      2.006,
+      2.028,
+      2.09,
+      2.091
+    ],
+    "Mg_Cl_A": 2.332,
+    "site": "contact"
+  },
+  "counterion_Mg_DME2_MeOEt_Cl_2": {
+    "E_best_Eh": -67.17530867,
+    "n_conformers": 301,
+    "CN_O": 5,
+    "Mg_O_A": [
+      1.942,
+      1.954,
+      1.975,
+      2.048,
+      2.05
+    ],
+    "Mg_Cl_A": 2.401,
+    "site": "contact"
+  },
+  "counterion_Mg_DME3_Cl_0": {
+    "E_best_Eh": -70.32736616,
+    "n_conformers": 56,
+    "CN_O": 6,
+    "Mg_O_A": [
+      1.922,
+      1.922,
+      1.943,
+      1.943,
+      1.997,
+      1.997
+    ],
+    "Mg_Cl_A": 4.763,
+    "site": "outer-sphere"
+  },
+  "free_Zwitterion_Bet": {
+    "E_best_Eh": -27.38103248,
+    "n_conformers": 1
+  },
+  "hop_hybrid_dma_end": {
+    "E_best_Eh": 0.0,
+    "n_conformers": 1,
+    "CN_O": 4,
+    "Mg_O_A": [
+      1.874,
+      1.898,
+      1.911,
+      2.056
+    ]
+  },
+  "hop_hybrid_dma_start": {
+    "E_best_Eh": 0.0,
+    "n_conformers": 1,
+    "CN_O": 4,
+    "Mg_O_A": [
+      1.871,
+      1.912,
+      2.039,
+      2.047
+    ]
+  },
+  "hop_pure_bet_end": {
+    "E_best_Eh": -76.57478126,
+    "n_conformers": 16,
+    "CN_O": 4,
+    "Mg_O_A": [
+      1.829,
+      1.853,
+      1.913,
+      1.917
+    ]
+  },
+  "hop_pure_bet_start": {
+    "E_best_Eh": 0.0,
+    "n_conformers": 1,
+    "CN_O": 4,
+    "Mg_O_A": [
+      1.851,
+      1.887,
+      1.989,
+      2.036
+    ]
+  }
+}

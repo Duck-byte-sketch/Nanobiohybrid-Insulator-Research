@@ -49,6 +49,120 @@
         "status": "omitted_mulliken_diffuse_artifact",
         "note": "Mulliken populations omitted due to diffuse-basis ill-conditioning."
       }
+    },
+    "Mg(DME)3_2+": {
+      "basis": "def2-SVP",
+      "solvation": "COSMO(eps=7.43, lebedev=11)",
+      "charge_ox": 2,
+      "charge_red": 1,
+      "E_ox_eh": -1125.88961351,
+      "E_red_eh": -1125.90562167,
+      "VEA_eV": 0.436,
+      "E_red_est_V_vs_Mg": -1.634,
+      "spin_localization": {
+        "S2": 0.7503,
+        "multiplicity": 2.0003,
+        "mg_spin_mulliken": 0.557,
+        "ligand_spin_mulliken": 0.4427,
+        "top_spin_atoms": [
+          [
+            "Mg",
+            0.557
+          ],
+          [
+            "H",
+            0.0307
+          ],
+          [
+            "H",
+            0.0306
+          ],
+          [
+            "H",
+            0.03
+          ],
+          [
+            "H",
+            0.0298
+          ]
+        ]
+      }
+    },
+    "Mg(DME)2(DMA)_2+": {
+      "basis": "def2-SVP",
+      "solvation": "COSMO(eps=7.43, lebedev=11)",
+      "charge_ox": 2,
+      "charge_red": 1,
+      "E_ox_eh": -1104.86565582,
+      "E_red_eh": -1104.89842735,
+      "VEA_eV": 0.892,
+      "E_red_est_V_vs_Mg": -1.178,
+      "spin_localization": {
+        "S2": 0.7531,
+        "multiplicity": 2.0031,
+        "mg_spin_mulliken": 0.0243,
+        "ligand_spin_mulliken": 0.9759,
+        "top_spin_atoms": [
+          [
+            "C",
+            0.7002
+          ],
+          [
+            "N",
+            0.1009
+          ],
+          [
+            "O",
+            0.0994
+          ],
+          [
+            "C",
+            -0.0694
+          ],
+          [
+            "H",
+            0.0475
+          ]
+        ]
+      }
+    },
+    "Mg(DME)2(Betaine)_2+": {
+      "basis": "def2-SVP",
+      "solvation": "COSMO(eps=7.43, lebedev=11)",
+      "charge_ox": 2,
+      "charge_red": 1,
+      "E_ox_eh": -1219.32697973,
+      "E_red_eh": -1219.35102108,
+      "VEA_eV": 0.654,
+      "E_red_est_V_vs_Mg": -1.416,
+      "spin_localization": {
+        "S2": 0.7523,
+        "multiplicity": 2.0023,
+        "mg_spin_mulliken": 0.1527,
+        "ligand_spin_mulliken": 0.8471,
+        "top_spin_atoms": [
+          [
+            "C",
+            0.4169
+          ],
+          [
+            "H",
+            0.2022
+          ],
+          [
+            "Mg",
+            0.1527
+          ],
+          [
+            "O",
+            0.0662
+          ],
+          [
+            "C",
+            -0.0573
+          ]
+        ]
+      }
     }
   }
 }

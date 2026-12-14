@@ -123,6 +123,15 @@ def shift_from_neighbor(xm, neighbor_atoms, n_host):
 
 def run_xtb_opt(work_dir, atoms, anchors, xm, label, fix_mg=True):
     work_dir.mkdir(parents=True, exist_ok=True)
+    opt_xyz = work_dir / "xtbopt.xyz"
+    out_log = work_dir / "xtb.out"
+    if opt_xyz.exists() and out_log.exists():
+        prev_out = out_log.read_text(encoding="utf-8", errors="ignore")
+        prev_e = get_energy(prev_out)
+        if prev_e is not None:
+            opt_atoms = parse_xyz(opt_xyz)
+            if min_mg_o_distance(opt_atoms) >= 1.60:
+                return prev_e, opt_atoms
     write_xyz(work_dir / "input.xyz", atoms, f"{label} x_mg={xm:.3f}")
     fix_list = (["1"] if fix_mg else []) + [str(a) for a in anchors]
     fix_str = ",".join(fix_list)
